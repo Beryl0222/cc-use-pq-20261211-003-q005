@@ -1,0 +1,123 @@
+{
+  "pack": {
+    "format": "foldout-press/1",
+    "review": "3766c1b1536dd809f03623d6abc5bc49834f2c16e109632e6120a4ea5d97f374",
+    "order": "b0ca13ec05a462f8b2d0f008682c87dfd24b68451338511ed3738e5d699a752e",
+    "bound": 400,
+    "bytes": 247,
+    "pages": [
+      {
+        "page": "EnglishSheet",
+        "route": "English",
+        "language": "en",
+        "shown": "Bridge\nOld stone bridge.\n\nMill\nFirst waterwheel.\n",
+        "bytes": 49,
+        "hash": "d125c4601dd4c3e6a575bfaede8039cbb5d8f14fea908d859d368411c955f6df",
+        "paragraphs": [
+          {
+            "stop": "Bridge",
+            "revision": 1,
+            "source": {
+              "channel": "RiverWire",
+              "from": 366,
+              "to": 547
+            },
+            "digest": "2ddc38c68fe3d9b9ae5c796227900b9fba3908b53c856f09592d817608d30db4"
+          },
+          {
+            "stop": "Mill",
+            "revision": 1,
+            "source": {
+              "channel": "RiverWire",
+              "from": 547,
+              "to": 726
+            },
+            "digest": "ce0a5844eba71ebab8e3e91c0087bc0b5a8c1acf38d5335045e42c4b2e5de7b8"
+          }
+        ]
+      },
+      {
+        "page": "FarmSheet",
+        "route": "FarmOnly",
+        "language": "base",
+        "shown": "Barn\n农具说明：一柜蓝布。\n",
+        "bytes": 36,
+        "hash": "9ab8cdd451b9b5ee7b8441e8fa53fae66db2c37d2a1ad2aeb4b7ae74d782cafe",
+        "paragraphs": [
+          {
+            "stop": "Barn",
+            "revision": 1,
+            "source": {
+              "channel": "FarmWire",
+              "from": 0,
+              "to": 116
+            },
+            "digest": "234df55622c95a69d0cd955cfe91507ca8df3b269aa47f347afa38b92531cd9e"
+          }
+        ]
+      },
+      {
+        "page": "StrollSheet",
+        "route": "RiverStroll",
+        "language": "base",
+        "shown": "Bridge\n百年石桥，请看第一块踏石。\n\nMill\n磨坊的第一个水轮。\n",
+        "bytes": 81,
+        "hash": "14493a11d86e6cfb59eede4fb9df7a37ce47dfc7d970dfbad170535108824230",
+        "paragraphs": [
+          {
+            "stop": "Bridge",
+            "revision": 1,
+            "source": {
+              "channel": "RiverWire",
+              "from": 0,
+              "to": 127
+            },
+            "digest": "0b3023f0d0fb02f81bad507592db7fe315b13f29a91ed1350ae6a850db0354cc"
+          },
+          {
+            "stop": "Mill",
+            "revision": 1,
+            "source": {
+              "channel": "RiverWire",
+              "from": 127,
+              "to": 240
+            },
+            "digest": "a360be7eca704866974d97d5da2156693772e54ab66f2fb5278aea9cf32ff377"
+          }
+        ]
+      },
+      {
+        "page": "WalkSheet",
+        "route": "RiverWalk",
+        "language": "base",
+        "shown": "Bridge\n百年石桥，请看第一块踏石。\n\nMill\n磨坊的第一个水轮。\n",
+        "bytes": 81,
+        "hash": "14493a11d86e6cfb59eede4fb9df7a37ce47dfc7d970dfbad170535108824230",
+        "paragraphs": [
+          {
+            "stop": "Bridge",
+            "revision": 1,
+            "source": {
+              "channel": "RiverWire",
+              "from": 0,
+              "to": 127
+            },
+            "digest": "0b3023f0d0fb02f81bad507592db7fe315b13f29a91ed1350ae6a850db0354cc"
+          },
+          {
+            "stop": "Mill",
+            "revision": 1,
+            "source": {
+              "channel": "RiverWire",
+              "from": 127,
+              "to": 240
+            },
+            "digest": "a360be7eca704866974d97d5da2156693772e54ab66f2fb5278aea9cf32ff377"
+          }
+        ]
+      }
+    ],
+    "held": []
+  },
+  "digest": "91c1e23567b6e2dc5e377d164a375ba7eedb33e2ffd32402050bd18711fe7452"
+}

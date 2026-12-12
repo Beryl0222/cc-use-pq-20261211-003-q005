@@ -1,0 +1,150 @@
+{
+  "initial": "3766c1b1536dd809f03623d6abc5bc49834f2c16e109632e6120a4ea5d97f374",
+  "current": "8314b488c02f99b98dcb3d4bbc45fd1d38f58fb18282b20a62ea9617f947dbf9",
+  "editionChanged": false,
+  "details": [
+    {
+      "route": "English",
+      "previous": "available",
+      "status": "needs_material",
+      "changes": [
+        {
+          "stop": "Mill",
+          "reason": "removed",
+          "before": {
+            "digest": "ce0a5844eba71ebab8e3e91c0087bc0b5a8c1acf38d5335045e42c4b2e5de7b8",
+            "visit": {
+              "from": 41,
+              "to": 56,
+              "wait": 0
+            },
+            "walk": {
+              "from": 35,
+              "to": 41,
+              "wait": 0
+            },
+            "origin": {
+              "channel": "RiverWire",
+              "from": 547,
+              "to": 726
+            }
+          },
+          "after": null
+        }
+      ],
+      "issues": [
+        {
+          "stop": "Mill",
+          "reason": "old_base"
+        }
+      ],
+      "needsReprint": true
+    },
+    {
+      "route": "FarmOnly",
+      "previous": "available",
+      "status": "available",
+      "changes": [],
+      "issues": [],
+      "needsReprint": false
+    },
+    {
+      "route": "RiverStroll",
+      "previous": "available",
+      "status": "available",
+      "changes": [
+        {
+          "stop": "Mill",
+          "reason": "content",
+          "before": {
+            "digest": "a360be7eca704866974d97d5da2156693772e54ab66f2fb5278aea9cf32ff377",
+            "visit": {
+              "from": 41,
+              "to": 56,
+              "wait": 0
+            },
+            "walk": {
+              "from": 35,
+              "to": 41,
+              "wait": 0
+            },
+            "origin": {
+              "channel": "RiverWire",
+              "from": 127,
+              "to": 240
+            }
+          },
+          "after": {
+            "digest": "86d21de0afa1a5f9c3e94f55b46c750a06062db4c694c0212527fda28a0a7198",
+            "visit": {
+              "from": 41,
+              "to": 56,
+              "wait": 0
+            },
+            "walk": {
+              "from": 35,
+              "to": 41,
+              "wait": 0
+            },
+            "origin": {
+              "channel": "RiverWire",
+              "from": 240,
+              "to": 366
+            }
+          }
+        }
+      ],
+      "issues": [],
+      "needsReprint": true
+    },
+    {
+      "route": "RiverWalk",
+      "previous": "available",
+      "status": "available",
+      "changes": [
+        {
+          "stop": "Mill",
+          "reason": "content",
+          "before": {
+            "digest": "a360be7eca704866974d97d5da2156693772e54ab66f2fb5278aea9cf32ff377",
+            "visit": {
+              "from": 41,
+              "to": 56,
+              "wait": 0
+            },
+            "walk": {
+              "from": 35,
+              "to": 41,
+              "wait": 0
+            },
+            "origin": {
+              "channel": "RiverWire",
+              "from": 127,
+              "to": 240
+            }
+          },
+          "after": {
+            "digest": "86d21de0afa1a5f9c3e94f55b46c750a06062db4c694c0212527fda28a0a7198",
+            "visit": {
+              "from": 41,
+              "to": 56,
+              "wait": 0
+            },
+            "walk": {
+              "from": 35,
+              "to": 41,
+              "wait": 0
+            },
+            "origin": {
+              "channel": "RiverWire",
+              "from": 240,
+              "to": 366
+            }
+          }
+        }
+      ],
+      "issues": [],
+      "needsReprint": true
+    }
+  ]
+}

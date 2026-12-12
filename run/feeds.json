@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "channel": "RiverWire",
+      "office": "River",
+      "file": "river.wire"
+    },
+    {
+      "channel": "FarmWire",
+      "office": "Farm",
+      "file": "farm.wire"
+    }
+  ]
+}

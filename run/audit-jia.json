@@ -1,0 +1,18 @@
+{
+  "format": "foldout-physical-audit/1",
+  "press": "6f6779f3f4e5fc85d937feec17f13b94445e5687c1f5f0e6c1d62727dd6ed05a",
+  "inventory": "f7ab25be3db0eaf402593d3887fad940b7cea521972f03042dd093402f37f42d",
+  "received": [
+    {
+      "page": "StrollSheet",
+      "size": 93,
+      "state": "digest"
+    },
+    {
+      "page": "WalkSheet",
+      "size": 93,
+      "state": "verified"
+    }
+  ],
+  "missing": []
+}

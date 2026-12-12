@@ -1,0 +1,93 @@
+{
+  "format": "foldout/1",
+  "edition": "VillageWalk",
+  "stops": [
+    {
+      "stop": "Bridge",
+      "office": "River",
+      "minutes": 10,
+      "windows": [
+        {
+          "from": 25,
+          "to": 70
+        }
+      ]
+    },
+    {
+      "stop": "Mill",
+      "office": "River",
+      "minutes": 15,
+      "windows": [
+        {
+          "from": 30,
+          "to": 100
+        }
+      ]
+    },
+    {
+      "stop": "Barn",
+      "office": "Farm",
+      "minutes": 10,
+      "windows": [
+        {
+          "from": 40,
+          "to": 82
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "Bridge",
+      "to": "Mill",
+      "minutes": 6,
+      "windows": [
+        {
+          "from": 28,
+          "to": 92
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "route": "English",
+      "language": "en",
+      "first": 25,
+      "latest": 78,
+      "stops": [
+        "Bridge",
+        "Mill"
+      ]
+    },
+    {
+      "route": "FarmOnly",
+      "language": "base",
+      "first": 45,
+      "latest": 67,
+      "stops": [
+        "Barn"
+      ]
+    },
+    {
+      "route": "RiverStroll",
+      "language": "base",
+      "first": 25,
+      "latest": 78,
+      "stops": [
+        "Bridge",
+        "Mill"
+      ]
+    },
+    {
+      "route": "RiverWalk",
+      "language": "base",
+      "first": 25,
+      "latest": 78,
+      "stops": [
+        "Bridge",
+        "Mill"
+      ]
+    }
+  ]
+}

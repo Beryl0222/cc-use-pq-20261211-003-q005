@@ -1,0 +1,185 @@
+{
+  "report": {
+    "format": "foldout-review/1",
+    "edition": "VillageWalk",
+    "cutoff": 26,
+    "guide": "200aa556bd4ce223e35b624989d545b0b5d08cb22ceb0b82ebae17dec6133f43",
+    "sources": [
+      {
+        "channel": "FarmWire",
+        "office": "Farm",
+        "size": 116,
+        "digest": "a3f4bbfd23b52bf0f5d718018d9b391a18380d9994a684f9761591fbfe846771"
+      },
+      {
+        "channel": "RiverWire",
+        "office": "River",
+        "size": 726,
+        "digest": "97ec13883854196f4e63ea0ecfc074c7175de0e5657da3899bd753ebe52bb47b"
+      }
+    ],
+    "routes": [
+      {
+        "route": "English",
+        "language": "en",
+        "requested": {
+          "from": 25,
+          "to": 78
+        },
+        "state": "needs_material",
+        "ribbon": [
+          {
+            "stop": "Bridge",
+            "text": "Old stone bridge.",
+            "edition": 1,
+            "digest": "2ddc38c68fe3d9b9ae5c796227900b9fba3908b53c856f09592d817608d30db4",
+            "source": {
+              "channel": "RiverWire",
+              "from": 366,
+              "to": 547
+            },
+            "visit": {
+              "from": 25,
+              "to": 35,
+              "wait": 0
+            }
+          }
+        ],
+        "issues": [
+          {
+            "stop": "Mill",
+            "reason": "old_base"
+          }
+        ]
+      },
+      {
+        "route": "FarmOnly",
+        "language": "base",
+        "requested": {
+          "from": 45,
+          "to": 67
+        },
+        "state": "available",
+        "ribbon": [
+          {
+            "stop": "Barn",
+            "text": "农具说明：一柜蓝布。",
+            "edition": 1,
+            "digest": "234df55622c95a69d0cd955cfe91507ca8df3b269aa47f347afa38b92531cd9e",
+            "source": {
+              "channel": "FarmWire",
+              "from": 0,
+              "to": 116
+            },
+            "visit": {
+              "from": 45,
+              "to": 55,
+              "wait": 0
+            }
+          }
+        ],
+        "issues": []
+      },
+      {
+        "route": "RiverStroll",
+        "language": "base",
+        "requested": {
+          "from": 25,
+          "to": 78
+        },
+        "state": "available",
+        "ribbon": [
+          {
+            "stop": "Bridge",
+            "text": "百年石桥，请看第一块踏石。",
+            "edition": 1,
+            "digest": "0b3023f0d0fb02f81bad507592db7fe315b13f29a91ed1350ae6a850db0354cc",
+            "source": {
+              "channel": "RiverWire",
+              "from": 0,
+              "to": 127
+            },
+            "visit": {
+              "from": 25,
+              "to": 35,
+              "wait": 0
+            }
+          },
+          {
+            "stop": "Mill",
+            "text": "磨坊的第二个水轮，已修复。",
+            "edition": 2,
+            "digest": "86d21de0afa1a5f9c3e94f55b46c750a06062db4c694c0212527fda28a0a7198",
+            "source": {
+              "channel": "RiverWire",
+              "from": 240,
+              "to": 366
+            },
+            "visit": {
+              "from": 41,
+              "to": 56,
+              "wait": 0
+            },
+            "walk": {
+              "from": 35,
+              "to": 41,
+              "wait": 0
+            }
+          }
+        ],
+        "issues": []
+      },
+      {
+        "route": "RiverWalk",
+        "language": "base",
+        "requested": {
+          "from": 25,
+          "to": 78
+        },
+        "state": "available",
+        "ribbon": [
+          {
+            "stop": "Bridge",
+            "text": "百年石桥，请看第一块踏石。",
+            "edition": 1,
+            "digest": "0b3023f0d0fb02f81bad507592db7fe315b13f29a91ed1350ae6a850db0354cc",
+            "source": {
+              "channel": "RiverWire",
+              "from": 0,
+              "to": 127
+            },
+            "visit": {
+              "from": 25,
+              "to": 35,
+              "wait": 0
+            }
+          },
+          {
+            "stop": "Mill",
+            "text": "磨坊的第二个水轮，已修复。",
+            "edition": 2,
+            "digest": "86d21de0afa1a5f9c3e94f55b46c750a06062db4c694c0212527fda28a0a7198",
+            "source": {
+              "channel": "RiverWire",
+              "from": 240,
+              "to": 366
+            },
+            "visit": {
+              "from": 41,
+              "to": 56,
+              "wait": 0
+            },
+            "walk": {
+              "from": 35,
+              "to": 41,
+              "wait": 0
+            }
+          }
+        ],
+        "issues": []
+      }
+    ],
+    "flagged": []
+  },
+  "checksum": "8314b488c02f99b98dcb3d4bbc45fd1d38f58fb18282b20a62ea9617f947dbf9"
+}

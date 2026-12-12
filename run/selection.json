@@ -1,0 +1,90 @@
+{
+  "oldPress": "91c1e23567b6e2dc5e377d164a375ba7eedb33e2ffd32402050bd18711fe7452",
+  "newPressJia": "6f6779f3f4e5fc85d937feec17f13b94445e5687c1f5f0e6c1d62727dd6ed05a",
+  "decisions": [
+    {
+      "page": "EnglishSheet",
+      "route": "English",
+      "oldBytes": 49,
+      "oldHash": "d125c4601dd4c3e6a575bfaede8039cbb5d8f14fea908d859d368411c955f6df",
+      "decision": "exclude_unconfirmed",
+      "basis": "路线 English 新版缺材料（needs_material），所属装配丙只有半条确认，整装配不进入本次递交"
+    },
+    {
+      "page": "FarmSheet",
+      "route": "FarmOnly",
+      "oldBytes": 36,
+      "oldHash": "9ab8cdd451b9b5ee7b8441e8fa53fae66db2c37d2a1ad2aeb4b7ae74d782cafe",
+      "decision": "reuse",
+      "basis": "新版报告下重算摘要相同（9ab8cdd451b9b5ee…），且 36B 不超乙纸面 50B"
+    },
+    {
+      "page": "StrollSheet",
+      "route": "RiverStroll",
+      "oldBytes": 81,
+      "oldHash": "14493a11d86e6cfb59eede4fb9df7a37ce47dfc7d970dfbad170535108824230",
+      "decision": "reprint",
+      "basis": "段落变动（Mill:content），旧 81B/14493a11d86e6cfb… → 新 93B/28525b1203b86a9f…，装甲（≤200B）"
+    },
+    {
+      "page": "WalkSheet",
+      "route": "RiverWalk",
+      "oldBytes": 81,
+      "oldHash": "14493a11d86e6cfb59eede4fb9df7a37ce47dfc7d970dfbad170535108824230",
+      "decision": "reprint",
+      "basis": "段落变动（Mill:content），旧 81B/14493a11d86e6cfb… → 新 93B/28525b1203b86a9f…，装甲（≤200B）"
+    }
+  ],
+  "assemblies": [
+    {
+      "name": "甲",
+      "bound": 200,
+      "bytes": 186,
+      "confirmed": true,
+      "submitted": true
+    },
+    {
+      "name": "乙",
+      "bound": 50,
+      "bytes": 36,
+      "confirmed": true,
+      "submitted": "reuse_confirmed_no_reprint"
+    },
+    {
+      "name": "丙",
+      "bound": 200,
+      "confirmed": false,
+      "held": [
+        {
+          "page": "EnglishSheet",
+          "route": "English",
+          "reason": "needs_material"
+        }
+      ],
+      "submitted": false
+    }
+  ],
+  "delivery": {
+    "verifiedFiles": [
+      {
+        "page": "WalkSheet",
+        "size": 93,
+        "state": "verified"
+      },
+      {
+        "page": "FarmSheet",
+        "size": 36,
+        "state": "verified"
+      }
+    ],
+    "failedFiles": [
+      {
+        "page": "StrollSheet",
+        "size": 93,
+        "state": "digest"
+      }
+    ],
+    "combinedVerifiedBytes": 129,
+    "note": "联合字节只统计 physical 审核 verified 的实际送达文件；digest 不符的 StrollSheet 不计入，待重送。"
+  }
+}

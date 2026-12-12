@@ -1,0 +1,14 @@
+{
+  "format": "foldout-physical/1",
+  "press": "6f6779f3f4e5fc85d937feec17f13b94445e5687c1f5f0e6c1d62727dd6ed05a",
+  "proofs": [
+    {
+      "page": "StrollSheet",
+      "path": "stroll-sheet.txt"
+    },
+    {
+      "page": "WalkSheet",
+      "path": "walk-sheet.txt"
+    }
+  ]
+}

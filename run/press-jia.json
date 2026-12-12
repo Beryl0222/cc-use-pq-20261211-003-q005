@@ -1,0 +1,73 @@
+{
+  "pack": {
+    "format": "foldout-press/1",
+    "review": "8314b488c02f99b98dcb3d4bbc45fd1d38f58fb18282b20a62ea9617f947dbf9",
+    "order": "3196db116137672cd9dc650e9445ffd7845bc5e96694853f14ada6eff328d8cd",
+    "bound": 200,
+    "bytes": 186,
+    "pages": [
+      {
+        "page": "StrollSheet",
+        "route": "RiverStroll",
+        "language": "base",
+        "shown": "Bridge\n百年石桥，请看第一块踏石。\n\nMill\n磨坊的第二个水轮，已修复。\n",
+        "bytes": 93,
+        "hash": "28525b1203b86a9f8edd716d8efd53fdea24e345926537251eb650b1453145d4",
+        "paragraphs": [
+          {
+            "stop": "Bridge",
+            "revision": 1,
+            "source": {
+              "channel": "RiverWire",
+              "from": 0,
+              "to": 127
+            },
+            "digest": "0b3023f0d0fb02f81bad507592db7fe315b13f29a91ed1350ae6a850db0354cc"
+          },
+          {
+            "stop": "Mill",
+            "revision": 2,
+            "source": {
+              "channel": "RiverWire",
+              "from": 240,
+              "to": 366
+            },
+            "digest": "86d21de0afa1a5f9c3e94f55b46c750a06062db4c694c0212527fda28a0a7198"
+          }
+        ]
+      },
+      {
+        "page": "WalkSheet",
+        "route": "RiverWalk",
+        "language": "base",
+        "shown": "Bridge\n百年石桥，请看第一块踏石。\n\nMill\n磨坊的第二个水轮，已修复。\n",
+        "bytes": 93,
+        "hash": "28525b1203b86a9f8edd716d8efd53fdea24e345926537251eb650b1453145d4",
+        "paragraphs": [
+          {
+            "stop": "Bridge",
+            "revision": 1,
+            "source": {
+              "channel": "RiverWire",
+              "from": 0,
+              "to": 127
+            },
+            "digest": "0b3023f0d0fb02f81bad507592db7fe315b13f29a91ed1350ae6a850db0354cc"
+          },
+          {
+            "stop": "Mill",
+            "revision": 2,
+            "source": {
+              "channel": "RiverWire",
+              "from": 240,
+              "to": 366
+            },
+            "digest": "86d21de0afa1a5f9c3e94f55b46c750a06062db4c694c0212527fda28a0a7198"
+          }
+        ]
+      }
+    ],
+    "held": []
+  },
+  "digest": "6f6779f3f4e5fc85d937feec17f13b94445e5687c1f5f0e6c1d62727dd6ed05a"
+}

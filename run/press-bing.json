@@ -1,0 +1,36 @@
+{
+  "format": "foldout-press/1",
+  "review": "8314b488c02f99b98dcb3d4bbc45fd1d38f58fb18282b20a62ea9617f947dbf9",
+  "order": "6aa3ec62715019c7ee3d9fc4b73da72474bab8dedbb7a28667483041d884e006",
+  "bound": 200,
+  "bytes": 36,
+  "pages": [
+    {
+      "page": "FarmCopy",
+      "route": "FarmOnly",
+      "language": "base",
+      "shown": "Barn\n农具说明：一柜蓝布。\n",
+      "bytes": 36,
+      "hash": "9ab8cdd451b9b5ee7b8441e8fa53fae66db2c37d2a1ad2aeb4b7ae74d782cafe",
+      "paragraphs": [
+        {
+          "stop": "Barn",
+          "revision": 1,
+          "source": {
+            "channel": "FarmWire",
+            "from": 0,
+            "to": 116
+          },
+          "digest": "234df55622c95a69d0cd955cfe91507ca8df3b269aa47f347afa38b92531cd9e"
+        }
+      ]
+    }
+  ],
+  "held": [
+    {
+      "page": "EnglishSheet",
+      "route": "English",
+      "reason": "needs_material"
+    }
+  ]
+}

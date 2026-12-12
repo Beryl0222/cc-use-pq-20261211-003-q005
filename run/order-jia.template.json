@@ -1,0 +1,23 @@
+{
+  "format": "foldout-press-order/1",
+  "review": "NEW_REVIEW_CHECKSUM",
+  "bound": 200,
+  "pages": [
+    {
+      "page": "StrollSheet",
+      "route": "RiverStroll",
+      "language": "base",
+      "first": 0,
+      "last": 2,
+      "headings": true
+    },
+    {
+      "page": "WalkSheet",
+      "route": "RiverWalk",
+      "language": "base",
+      "first": 0,
+      "last": 2,
+      "headings": true
+    }
+  ]
+}
